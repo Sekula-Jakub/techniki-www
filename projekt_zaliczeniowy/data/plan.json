@@ -1,0 +1,27 @@
+[
+  {
+    "godzina": "11:00 - 11:15",
+    "wydarzenie": "Przelot zespołu \"Eagles\"",
+    "gdzie": "Nad lotniskiem"
+  },
+  {
+    "godzina": "11:30 - 12:30",
+    "wydarzenie": "Wykład kpt. Mirosława",
+    "gdzie": "Hangar nr 2"
+  },
+  {
+    "godzina": "13:00 - 13:15",
+    "wydarzenie": "Przelot samolotów Eurofighter",
+    "gdzie": "Nad lotniskiem"
+  },
+  {
+    "godzina": "15:00 - 17:00",
+    "wydarzenie": "Symulator F16",
+    "gdzie": "Hangar nr 1"
+  },
+  {
+    "godzina": "17:15 - 17:45",
+    "wydarzenie": "Przelot zespołu \"G-Force\"",
+    "gdzie": "Nad lotniskiem"
+  }
+]
