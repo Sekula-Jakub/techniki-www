@@ -201,7 +201,7 @@ th {
 }
 
 #mapa {
-    height: 400px;
+    height: auto;
     background-color: var(--szary);
 }
 

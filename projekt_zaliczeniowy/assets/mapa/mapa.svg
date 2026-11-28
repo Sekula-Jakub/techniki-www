@@ -1,0 +1,212 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" font-family="Anton, Impact, sans-serif" font-size="18" text-anchor="middle" dominant-baseline="middle" xmlns:c2pa="http://c2pa.org/manifest">
+  <defs>
+    <!-- żebra dachu hangaru -->
+    <pattern id="dach" width="14" height="14" patternUnits="userSpaceOnUse">
+      <line x1="0" y1="0" x2="0" y2="14" stroke="#002060" stroke-opacity="0.25" stroke-width="2"/>
+    </pattern>
+    <!-- tłum widzów -->
+    <pattern id="ludzie" width="12" height="12" patternUnits="userSpaceOnUse">
+      <circle cx="3" cy="3" r="2" fill="#002060" fill-opacity="0.45"/>
+      <circle cx="9" cy="9" r="2" fill="#002060" fill-opacity="0.45"/>
+    </pattern>
+    <!-- markiza nad sklepem -->
+    <pattern id="markiza" width="16" height="10" patternUnits="userSpaceOnUse">
+      <rect width="8" height="10" fill="#fcdc9c"/>
+      <rect x="8" width="8" height="10" fill="#ffffff"/>
+    </pattern>
+    <!-- linie miejsc parkingowych -->
+    <pattern id="miejsca" x="110" y="0" width="20" height="40" patternUnits="userSpaceOnUse">
+      <line x1="1" y1="0" x2="1" y2="40" stroke="#ffffff" stroke-width="2"/>
+    </pattern>
+    <!-- ścieżki dla pieszych: wejście, hangary, sklep, jedzenie, strefa widzów -->
+    <g id="sciezki">
+      <rect x="545" y="245" width="40" height="295"/>
+      <rect x="585" y="245" width="315" height="25"/>
+      <rect x="100" y="365" width="485" height="20"/>
+    </g>
+  </defs>
+
+  <!-- tło (trawa) -->
+  <rect width="1000" height="600" fill="#f1f3f6"/>
+
+  <!-- ===== drogi dla pojazdów (tylko tło) ===== -->
+  <g fill="#d3d9e0">
+    <rect x="100" y="115" width="430" height="35"/>  <!-- droga kołowania do płyt -->
+    <rect x="60" y="390" width="880" height="20"/>   <!-- droga serwisowa -->
+    <rect x="470" y="410" width="60" height="130"/>  <!-- dojazd do wejścia -->
+    <rect x="235" y="408" width="30" height="12"/>   <!-- zjazd na parking -->
+  </g>
+  <g stroke="#f0c25a" stroke-width="3" stroke-dasharray="10 8" fill="none">
+    <line x1="108" y1="132" x2="522" y2="132"/>
+    <line x1="500" y1="414" x2="500" y2="538"/>
+  </g>
+
+  <!-- drzewa -->
+  <g fill="#bfc7d0" stroke="#9aa5b4" stroke-width="2">
+    <circle cx="625" cy="470" r="16"/>
+    <circle cx="660" cy="515" r="20"/>
+    <circle cx="710" cy="458" r="14"/>
+    <circle cx="755" cy="525" r="18"/>
+    <circle cx="815" cy="470" r="20"/>
+    <circle cx="860" cy="525" r="15"/>
+    <circle cx="905" cy="485" r="17"/>
+  </g>
+
+  <!-- ścieżki dla pieszych (obrys + białe wypełnienie) -->
+  <use href="#sciezki" fill="#c7cfd8" stroke="#c7cfd8" stroke-width="3"/>
+  <use href="#sciezki" fill="#ffffff"/>
+
+  <!-- ===== obiekty (<title> to dymek po najechaniu) ===== -->
+
+  <!-- płyta postojowa przed hangarem nr 1 -->
+  <g class="obiekt">
+    <title>Płyta postojowa przy hangarze nr 1</title>
+    <rect class="baza" x="100" y="145" width="200" height="115" fill="#d3d9e0" stroke="#002060" stroke-width="2"/>
+    <line x1="200" y1="150" x2="200" y2="256" stroke="#f0c25a" stroke-width="3" stroke-dasharray="10 8"/>
+    <text x="200" y="200" font-size="14" fill="#002060" stroke="#d3d9e0" stroke-width="4" paint-order="stroke">Płyta postojowa</text>
+  </g>
+
+  <!-- płyta postojowa przed hangarem nr 2 -->
+  <g class="obiekt">
+    <title>Płyta postojowa przy hangarze nr 2</title>
+    <rect class="baza" x="330" y="145" width="200" height="115" fill="#d3d9e0" stroke="#002060" stroke-width="2"/>
+    <line x1="430" y1="150" x2="430" y2="256" stroke="#f0c25a" stroke-width="3" stroke-dasharray="10 8"/>
+    <text x="430" y="200" font-size="14" fill="#002060" stroke="#d3d9e0" stroke-width="4" paint-order="stroke">Płyta postojowa</text>
+  </g>
+
+  <!-- strefa widzów (duża, z wejściami od strony ścieżek) -->
+  <g class="obiekt">
+    <title>Strefa widzów: stąd najlepiej oglądać pokazy w powietrzu</title>
+    <rect class="baza" x="580" y="125" width="320" height="120" fill="#fdeec6" stroke="#002060" stroke-width="2" stroke-dasharray="8 5"/>
+    <rect x="580" y="125" width="320" height="120" fill="url(#ludzie)"/>
+    <!-- przejścia w płocie -->
+    <g fill="#ffffff">
+      <rect x="600" y="238" width="40" height="12"/>
+      <rect x="735" y="238" width="30" height="12"/>
+      <rect x="840" y="238" width="30" height="12"/>
+    </g>
+    <text x="740" y="185" font-size="24" fill="#002060" stroke="#fdeec6" stroke-width="6" paint-order="stroke">Strefa widzów</text>
+  </g>
+
+  <!-- pas startowy -->
+  <g class="obiekt pas">
+    <title>Pas startowy: tutaj startują i lądują samoloty</title>
+    <rect class="baza" x="60" y="40" width="880" height="75" rx="6" fill="#002060" stroke="#002060" stroke-width="2"/>
+    <g stroke="#ffffff" stroke-opacity="0.8" stroke-width="2">
+      <line x1="70" y1="46" x2="930" y2="46"/>
+      <line x1="70" y1="109" x2="930" y2="109"/>
+    </g>
+    <g stroke="#ffffff" stroke-width="4" stroke-dasharray="28 18">
+      <line x1="140" y1="77.5" x2="410" y2="77.5"/>
+      <line x1="590" y1="77.5" x2="860" y2="77.5"/>
+    </g>
+    <!-- progi pasa -->
+    <g fill="#ffffff">
+      <rect x="72" y="50" width="28" height="4"/><rect x="72" y="58" width="28" height="4"/><rect x="72" y="66" width="28" height="4"/>
+      <rect x="72" y="90" width="28" height="4"/><rect x="72" y="98" width="28" height="4"/>
+      <rect x="900" y="50" width="28" height="4"/><rect x="900" y="58" width="28" height="4"/><rect x="900" y="66" width="28" height="4"/>
+      <rect x="900" y="90" width="28" height="4"/><rect x="900" y="98" width="28" height="4"/>
+    </g>
+    <text x="122" y="78" font-size="22" fill="#ffffff" transform="rotate(90 122 78)">09</text>
+    <text x="878" y="78" font-size="22" fill="#ffffff" transform="rotate(-90 878 78)">27</text>
+    <text x="500" y="78" fill="#ffffff">Pas startowy</text>
+  </g>
+
+  <!-- hangar nr 1 -->
+  <g class="obiekt">
+    <title>Hangar nr 1: symulator F-16, 15:00 - 17:00</title>
+    <rect class="baza" x="100" y="260" width="200" height="105" rx="6" fill="#bfc7d0" stroke="#002060" stroke-width="2"/>
+    <rect x="100" y="260" width="200" height="105" rx="6" fill="url(#dach)"/>
+    <rect x="130" y="256" width="140" height="8" fill="#fcdc9c" stroke="#002060" stroke-width="1.5"/>
+    <rect x="145" y="297" width="110" height="30" rx="15" fill="#ffffff" stroke="#002060" stroke-width="1.5"/>
+    <text x="200" y="313" font-size="16" fill="#002060">Hangar nr 1</text>
+  </g>
+
+  <!-- hangar nr 2 -->
+  <g class="obiekt">
+    <title>Hangar nr 2: wykład kpt. Mirosława, 11:30 - 12:30</title>
+    <rect class="baza" x="330" y="260" width="200" height="105" rx="6" fill="#bfc7d0" stroke="#002060" stroke-width="2"/>
+    <rect x="330" y="260" width="200" height="105" rx="6" fill="url(#dach)"/>
+    <rect x="360" y="256" width="140" height="8" fill="#fcdc9c" stroke="#002060" stroke-width="1.5"/>
+    <rect x="375" y="297" width="110" height="30" rx="15" fill="#ffffff" stroke="#002060" stroke-width="1.5"/>
+    <text x="430" y="313" font-size="16" fill="#002060">Hangar nr 2</text>
+  </g>
+
+  <!-- wieża kontroli lotów (widok z góry: ośmiokąt) -->
+  <g class="obiekt">
+    <title>Wieża kontroli lotów (niedostępna dla zwiedzających)</title>
+    <polygon class="baza" points="650.3,268 672,289.7 672,320.3 650.3,342 619.7,342 598,320.3 598,289.7 619.7,268" fill="#bfc7d0" stroke="#002060" stroke-width="2"/>
+    <polygon points="645,281 659,295 659,315 645,329 625,329 611,315 611,295 625,281" fill="#002060"/>
+    <circle cx="635" cy="305" r="9" fill="#fcdc9c" stroke="#ffffff" stroke-width="2"/>
+    <text x="635" y="358" font-size="16" fill="#002060">Wieża</text>
+  </g>
+
+  <!-- sklep -->
+  <g class="obiekt">
+    <title>Sklep: pamiątki z pokazu</title>
+    <rect class="baza" x="700" y="270" width="95" height="50" rx="4" fill="#bfc7d0" stroke="#002060" stroke-width="2"/>
+    <rect x="700" y="270" width="95" height="10" fill="url(#markiza)" stroke="#002060" stroke-width="1.5"/>
+    <text x="747" y="301" font-size="16" fill="#002060">Sklep</text>
+  </g>
+
+  <!-- jedzenie -->
+  <g class="obiekt">
+    <title>Jedzenie: posiłki, przekąski i napoje</title>
+    <rect class="baza" x="805" y="270" width="95" height="50" rx="4" fill="#bfc7d0" stroke="#002060" stroke-width="2"/>
+    <rect x="805" y="270" width="95" height="10" fill="url(#markiza)" stroke="#002060" stroke-width="1.5"/>
+    <text x="852" y="301" font-size="16" fill="#002060">Jedzenie</text>
+  </g>
+
+  <!-- toalety -->
+  <g class="obiekt">
+    <title>Toalety</title>
+    <rect class="baza" x="700" y="330" width="95" height="45" rx="4" fill="#bfc7d0" stroke="#002060" stroke-width="2"/>
+    <line x1="747" y1="336" x2="747" y2="369" stroke="#002060" stroke-width="1.5"/>
+    <text x="724" y="353" font-size="16" fill="#002060">WC</text>
+    <text x="770" y="353" font-size="16" fill="#002060">WC</text>
+  </g>
+
+  <!-- parking -->
+  <g class="obiekt">
+    <title>Parking: bezpłatny dla gości</title>
+    <rect class="baza" x="100" y="418" width="300" height="140" rx="6" fill="#aeb8c4" stroke="#002060" stroke-width="2"/>
+    <rect x="110" y="428" width="280" height="40" fill="url(#miejsca)"/>
+    <rect x="110" y="508" width="280" height="40" fill="url(#miejsca)"/>
+    <g stroke="#002060" stroke-width="1">
+      <!-- rząd górny -->
+      <rect x="113" y="434" width="14" height="28" rx="3" fill="#002060"/>
+      <rect x="133" y="434" width="14" height="28" rx="3" fill="#ffffff"/>
+      <rect x="173" y="434" width="14" height="28" rx="3" fill="#6b7fa8"/>
+      <rect x="193" y="434" width="14" height="28" rx="3" fill="#002060"/>
+      <rect x="253" y="434" width="14" height="28" rx="3" fill="#ffffff"/>
+      <rect x="293" y="434" width="14" height="28" rx="3" fill="#6b7fa8"/>
+      <rect x="313" y="434" width="14" height="28" rx="3" fill="#002060"/>
+      <rect x="353" y="434" width="14" height="28" rx="3" fill="#ffffff"/>
+      <!-- rząd dolny -->
+      <rect x="133" y="514" width="14" height="28" rx="3" fill="#6b7fa8"/>
+      <rect x="153" y="514" width="14" height="28" rx="3" fill="#002060"/>
+      <rect x="213" y="514" width="14" height="28" rx="3" fill="#ffffff"/>
+      <rect x="233" y="514" width="14" height="28" rx="3" fill="#6b7fa8"/>
+      <rect x="273" y="514" width="14" height="28" rx="3" fill="#002060"/>
+      <rect x="333" y="514" width="14" height="28" rx="3" fill="#ffffff"/>
+      <rect x="373" y="514" width="14" height="28" rx="3" fill="#6b7fa8"/>
+    </g>
+    <text x="250" y="488" font-size="18" fill="#002060" stroke="#aeb8c4" stroke-width="4" paint-order="stroke">Parking</text>
+  </g>
+
+  <!-- wejście główne -->
+  <g class="obiekt">
+    <title>Wejście: tutaj pokazujesz swój bilet w formie PDF</title>
+    <rect class="baza" x="440" y="540" width="120" height="40" rx="4" fill="#bfc7d0" stroke="#002060" stroke-width="2"/>
+    <rect x="436" y="536" width="10" height="48" fill="#002060"/>
+    <rect x="554" y="536" width="10" height="48" fill="#002060"/>
+    <text x="500" y="561" font-size="16" fill="#002060">Wejście</text>
+  </g>
+
+  <!-- strzałka północy -->
+  <g transform="translate(955 565)">
+    <circle r="22" fill="#ffffff" stroke="#002060" stroke-width="2"/>
+    <path d="M0,-15 L7,9 L0,4 L-7,9 Z" fill="#002060"/>
+    <text y="-31" font-size="14" fill="#002060">N</text>
+  </g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYToyZTQ4NTYxMy0zZWUxLTRhZmMtYjRlOC1jMDQ1ZjYzNmUwMWYAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaFVzayYkf/JlD4rXU/uaZJcAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDplZjA1N2RkMS1iY2JlLTRlNzYtYmExNC1hMGJkMWRjMGJmNTdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo9CuaA9+GNrtZED413Gr0WQAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFgg+iEngSk64J/2zuwSdWPJN40PJMrBq8T/tkUeLC2FBQmkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaE/49dsK/Ic7XRTlESyQ5+EAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIFIZ9fs2M47gEN/qVattoa3ch7wnYzO9XP3UT7fCyFDXZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GSwMZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjJlNDg1NjEzLTNlZTEtNGFmYy1iNGU4LWMwNDVmNjM2ZTAxZi9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjQyMzE0NjAzLWI1MTgtNDEzMS1iNzZmLWU2MGI4OTAyMzViYXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCD6ISeBKTrgn/bO7BJ1Y8k3jQ8kysGrxP+2RR4sLYUFCaJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg0qW6pq7BUj4sIWfDJIGk/6vyAm7qsJl/cEyH9kL0dHqiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFggn+/3bELTjf8JOAXohkRlBHvNd+mjzx4hfDuhgh8Asid0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQKw6uGSAxo9a9xY36puuJKprjdLOP6zgSEY6Fa6WJu3z7VDvg1S5jM3CLQyH6AM2rl7R/y1ZQvE/wYtJxzYzFY8=</c2pa:manifest></metadata></svg>
