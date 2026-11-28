@@ -1,0 +1,38 @@
+[
+  {
+    "godzina": "10:00",
+    "samoloty": 0
+  },
+  {
+    "godzina": "11:00",
+    "samoloty": 4
+  },
+  {
+    "godzina": "12:00",
+    "samoloty": 2
+  },
+  {
+    "godzina": "13:00",
+    "samoloty": 5
+  },
+  {
+    "godzina": "14:00",
+    "samoloty": 3
+  },
+  {
+    "godzina": "15:00",
+    "samoloty": 6
+  },
+  {
+    "godzina": "16:00",
+    "samoloty": 4
+  },
+  {
+    "godzina": "17:00",
+    "samoloty": 7
+  },
+  {
+    "godzina": "18:00",
+    "samoloty": 1
+  }
+]

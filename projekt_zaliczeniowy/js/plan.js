@@ -1,8 +1,8 @@
 async function wczytajPlan() {
-    const odpowiedz = await fetch("data/plan.json");
-    const plan = await odpowiedz.json();
+    let odpowiedz = await fetch("data/plan.json");
+    let plan = await odpowiedz.json();
 
-    const tresc = document.getElementById("plan-tresc");
+    let tresc = document.getElementById("plan-tresc");
 
     plan.forEach(pozycja => {
         tresc.innerHTML += `
